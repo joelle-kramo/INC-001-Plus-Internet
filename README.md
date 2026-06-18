@@ -11,6 +11,7 @@ Un utilisateur signale qu'il n'a plus d'accès à Internet depuis son poste de t
 ## Diagnostic
 
 ### Vérification de l'adresse IP
+Commande :
 ipconfig
 
 -> Vérifier :
