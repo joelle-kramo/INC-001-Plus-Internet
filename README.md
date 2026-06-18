@@ -46,7 +46,7 @@ Puis vérification de la connectivité
 - Résolution DNS fonctionnelle
 
 ## Compétences démontrées
--TCP/IP
+- TCP/IP
 - DHCP
 - DNS
 - Diagnostic réseau
